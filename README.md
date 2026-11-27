@@ -4,7 +4,7 @@
 
 Дашборд «Огляд продукту» для мобільного застосунку. Він закриває щоденні питання продакт-менеджера: скільки користувачів прийшло, чи користуються вони продуктом і скільки грошей це приносить.
 
-- **Tableau Public:** _посилання буде додано після публікації_
+- **Tableau Public:** [Lab3_Product_Dashboard_v7 / Product Overview](https://public.tableau.com/app/profile/ivan.shvedenko/viz/Lab3_Product_Dashboard_v7/ProductOverview)
 - **Резервна копія:** [`Lab3_Product_Dashboard.twbx`](Lab3_Product_Dashboard.twbx). Це Tableau Packaged Workbook, дані вшиті у файл.
 
 ## Модель даних
